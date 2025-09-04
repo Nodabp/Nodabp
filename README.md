@@ -1,19 +1,3 @@
-
-<!--
-**Nodabp/Nodabp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 # 👋 Hi there, I'm byeongMin
 
 백엔드 개발자로서 기술뿐만 아니라 **사용자 경험까지 고민하는 개발자**입니다.  
@@ -78,6 +62,7 @@ Here are some ideas to get you started:
 ## 📌 Portfolio & Links
 
 - 🗂️ [Portfolio 바로가기](https://lbmporpolio.vercel.app/)
+- 🥗 [샐러데이 키오스 앱 바로가기](https://github.com/Nodabp/saladay_api)
 
 ---
 
