@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">ByeongMin — AI · Software Developer</title>
+<desc id="desc">Backend, LLM, Automation. Design, build, verify.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#122a2c"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9edfd1" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/><rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><circle cx="62" cy="57" r="5" fill="#7ee7c4"/><text x="80" y="63" font-size="15" letter-spacing="3" fill="#9edfd1">AI · SOFTWARE DEVELOPER</text>
+<text x="56" y="151" font-size="64" font-weight="700" fill="#f0f6fc">ByeongMin<tspan fill="#7ee7c4">.</tspan></text>
+<text x="60" y="196" font-size="21" fill="#bac9cf">Backend foundation. AI-powered development.</text>
+<text x="60" y="271" font-size="13" letter-spacing="2.5" fill="#91abae">BACKEND / LLM / AUTOMATION</text>
+<g transform="translate(835 54)" fill="none" stroke="#7ee7c4"><rect x="28" y="18" width="186" height="186" rx="38" transform="rotate(18 121 111)" opacity=".18"/><rect x="43" y="33" width="156" height="156" rx="30" transform="rotate(-12 121 111)" opacity=".4"/><path d="M93 79l-29 32 29 32m57-64 29 32-29 32m-20-74-19 84" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="221" cy="60" r="5" fill="#7ee7c4"/></g>
+<text x="872" y="271" font-size="13" letter-spacing="2" fill="#9edfd1">DESIGN → BUILD → VERIFY</text></g>
+</svg>
